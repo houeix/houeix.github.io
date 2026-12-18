@@ -58,7 +58,7 @@ redirect_from:
 - Nationwide Diffusion of Technology: Experimental Evidence from Multiple Networks [_Coming soon!_] <br>  _Media Coverage_: <a href="https://www.liberation.fr/international/afrique/senegal-wave-le-pingouin-qui-bouleverse-le-secteur-du-paiement-mobile-20230304_RVTXWHCGSBB5XNDNKLNP5SCSVQ/?utm_medium=Social&utm_source=Twitter&xtor=CS7-51-#Echobox=1677936658-1">_Liberation_</a>
 
     
-- <a href="https://houeix.github.io/files/PeerRanking.pdf">Aggregating Partial Rankings from Neighbors: Methodology and Empirical Evidence</a> (with <a href="https://sites.google.com/view/pascaline-dupas/home">Pascaline Dupas</a> and <a href="https://web.stanford.edu/~fafchamp/">Marcel Fafchamps</a>), R&R ***Quantitative Economics***
+- <a href="https://houeix.github.io/files/PeerRanking.pdf">Aggregating Partial Rankings from Neighbors: Methodology and Empirical Evidence</a> (with <a href="https://sites.google.com/view/pascaline-dupas/home">Pascaline Dupas</a> and <a href="https://web.stanford.edu/~fafchamp/">Marcel Fafchamps</a>), Conditionally accepted, ***Quantitative Economics***
    <details>
         <summary>Abstract</summary> 
         <div class="abstract-content">
