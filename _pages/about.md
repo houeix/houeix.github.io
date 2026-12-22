@@ -1,11 +1,10 @@
 ---
-permalink: /
+# Old homepage, kept for reference. The live homepage is now /index.html at the top of the repo.
+published: false
+permalink: /about-old/
 title: 
 excerpt: 
 author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
 ---
 
 <div class="profile-container">
